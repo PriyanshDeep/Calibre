@@ -1,0 +1,13 @@
+{
+  "name": "calibre",
+  "version": "1.0.0",
+  "description": "A private forecasting journal that measures how well your confidence matches reality.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calibre – find out how right you really are</title>
+  <meta name="description" content="Log predictions with a confidence level, resolve them later, and see how well your confidence matches reality.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#app">Skip to content</a>
+  <header class="top" id="top" hidden>
+    <a class="brand" href="#/">Calibre</a>
+    <nav aria-label="Main">
+      <a href="#/" data-nav="/">Dashboard</a>
+      <a href="#/predictions" data-nav="/predictions">Predictions</a>
+      <a href="#/new" data-nav="/new">New prediction</a>
+    </nav>
+    <div class="who"><span id="whoami"></span><button class="ghost" id="logout" type="button">Sign out</button></div>
+  </header>
+  <main id="app" tabindex="-1"><p class="muted pad">Loading…</p></main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="pad">Calibre needs JavaScript to run.</p></noscript>
+  <script src="/app.js"></script>
+</body>
+</html>
