@@ -50,7 +50,11 @@ git push -u origin main
 License: MIT (see `LICENSE`).
 
 ## Screenshots
-_Add screenshots to `docs/` and link them here._
+### Dashboard
+![Calibre dashboard showing the Brier score and calibration chart](docs/dashboard.png)
+
+### New prediction
+![Form for logging a prediction with a confidence slider](docs/new-prediction.png)
 
 ## Security notes
 Scrypt password hashing, session tokens stored only as SHA-256 hashes, `SameSite=Strict` cookies plus same-origin checks on writes, strict CSP, request size limit, login rate limiting, per-user data isolation, no `innerHTML` in the front end, CSV formula neutralisation.
